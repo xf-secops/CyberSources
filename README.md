@@ -19,6 +19,10 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 
 
 
+## 💜 Sponsors
+
+CyberSources is free and open, and sponsors help keep it updated. **[Become a sponsor](https://github.com/sponsors/bst04)** to get your name or your company's logo here.
+
 ## 📋 Content
 
 **OSINT**
